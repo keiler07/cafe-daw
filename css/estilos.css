@@ -1,0 +1,120 @@
+:root {
+  --oscuro: #24352b;
+  --verde: #456b50;
+  --crema: #f5f0e6;
+  --blanco: #ffffff;
+  --texto: #26312a;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texto);
+  background: var(--crema);
+  line-height: 1.6;
+}
+.cabecera {
+  color: var(--blanco);
+  background: var(--oscuro);
+}
+.navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 8%;
+}
+.navegacion a {
+  color: var(--blanco);
+  text-decoration: none;
+}
+.navegacion .marca {
+  margin-right: auto;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.hero {
+  max-width: 850px;
+  margin: auto;
+  padding: 75px 20px 90px;
+  text-align: center;
+}
+.hero h1 {
+  margin: 10px 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+.etiqueta {
+  color: #d7c59f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.boton {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 20px;
+  color: var(--oscuro);
+  background: #e6d3ad;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.contenedor {
+  width: min(1050px, 90%);
+  margin: 35px auto;
+}
+.seccion {
+  margin-bottom: 25px;
+  padding: 28px;
+  background: var(--blanco);
+  border-radius: 10px;
+}
+.seccion h2 {
+  margin-top: 0;
+  color: var(--verde);
+}
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+.tarjeta {
+  padding: 18px;
+  background: var(--crema);
+  border-radius: 8px;
+}
+.tarjeta h3 {
+  margin-top: 0;
+}
+.tarjeta strong {
+  color: var(--verde);
+}
+.contacto a {
+  color: var(--verde);
+}
+.pie {
+  padding: 18px;
+  color: var(--blanco);
+  background: var(--oscuro);
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .navegacion {
+    gap: 12px;
+  }
+  .navegacion .marca {
+    width: 100%;
+  }
+  .hero {
+    padding-top: 55px;
+    padding-bottom: 65px;
+  }
+  .seccion {
+    padding: 20px;
+  }
+}
